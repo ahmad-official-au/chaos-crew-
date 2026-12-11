@@ -1,0 +1,5 @@
+streamlit
+sentence-transformers
+torch
+pandas
+rank_bm25
